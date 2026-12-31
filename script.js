@@ -33,6 +33,10 @@ const UI = {
   visitSite:     { fr: "Visiter le site",                                   en: "Visit site" },
   viewRepo:      { fr: "Voir le dépôt",                                     en: "View repository" },
   viewDemo:      { fr: "Voir la démo",                                      en: "View demo" },
+  playGame:      { fr: "Jouer",                                             en: "Play" },
+  cardDemo:      { fr: "Démo",                                              en: "Demo" },
+  cardSite:      { fr: "Site",                                              en: "Site" },
+  cardRepo:      { fr: "Dépôt",                                             en: "Repo" },
   close:         { fr: "Fermer",                                            en: "Close" },
 };
 
@@ -67,6 +71,21 @@ const CVS_FR = [
 
 const PROJECTS_FR = [
   {
+    name: "Orders & Disorder",
+    tagline: "Projet personnel · Jeu de stratégie en ligne, conçu d'abord pour le téléphone",
+    status: { label: "En ligne", cls: "prod" },
+    game: true,
+    img: "/assets/images/projects/orders-disorder.png",
+    context: "Un jeu de tactique au tour par tour complet, jouable dans le navigateur, sans installation ni compte pour la démo.",
+    problem: "Faire évoluer des règles nombreuses (unités, météo, modes de victoire, IA) sans régression, avec la même expérience sur téléphone et sur ordinateur.",
+    solution: "Un moteur de règles indépendant de l'affichage, des cartes et missions décrites en données, et un rendu Phaser par-dessus.",
+    features: ["30 opérations, 24 unités et neuf façons de gagner", "IA en trois difficultés, ou partie à deux sur le même appareil ou à distance", "Atelier de cartes avec import et export", "Cinq langues : français, anglais, allemand, espagnol, italien", "Compte facultatif et sauvegarde en ligne"],
+    architecture: "JavaScript sans étape de build : moteur sans DOM, plateau Phaser 4, comptes et parties à distance sur Supabase, hébergement Vercel. Plus de 2 000 tests automatisés et des recettes navigateur.",
+    value: "Un produit mené de l'idée à la mise en ligne. Des assistants IA accélèrent le code, les images et les voix ; je garde les règles, les arbitrages et la validation de chaque version.",
+    stack: ["JavaScript", "Phaser 4", "Supabase", "Vercel"],
+    site: "https://orders-disorder.com/"
+  },
+  {
     name: "Security-Base",
     tagline: "Projet personnel · Architecture inspirée d'environnements professionnels",
     status: { label: "Projet métier / Anonymisé", cls: "portfolio" },
@@ -83,16 +102,16 @@ const PROJECTS_FR = [
   },
   {
     name: "CV Forge",
-    tagline: "Projet personnel · Prototype local-first",
-    status: { label: "Idée / Prototype", cls: "concept" },
+    tagline: "Projet personnel · Application locale, open source (MIT)",
+    status: { label: "V1 fonctionnelle", cls: "done" },
     img: "/assets/images/projects/cv-forge.jpg",
     context: "Candidatures multiples à personnaliser sans dérive ni invention.",
     problem: "Générer des CV adaptés à chaque offre tout en garantissant qu'aucun fait n'est inventé.",
     solution: "Un assistant local-first qui compose les documents à partir d'un référentiel de faits validés et conserve l'historique.",
-    features: ["Matching offre / profil", "Génération strictement contrôlée par les faits", "Historique exact des candidatures"],
-    architecture: "Application local-first, interface Angular, traitements Python, stockage SQLite.",
+    features: ["Analyse de l'offre sans IA, par mots-clés", "Banque de preuves reliée au profil", "Avant / Après : chaque ajout est validé avant l'export PDF", "Suivi des candidatures"],
+    architecture: "API FastAPI et SQLite servant une interface Angular 21, tout reste sur la machine. 97 tests backend et 53 tests frontend.",
     value: "Gain de temps, cohérence des candidatures et contrôle total sur le contenu.",
-    stack: ["Local-first", "Angular", "Python", "SQLite"],
+    stack: ["Angular 21", "FastAPI", "Python", "SQLite"],
     demo: "/projects/cvforge-lite/",
     repo: "https://github.com/Ninewashburn/Cv-Forge"
   },
@@ -108,7 +127,7 @@ const PROJECTS_FR = [
     architecture: "Next.js et TypeScript, mise en page Tailwind CSS, déploiement Vercel.",
     value: "Un site réel en production : visibilité en ligne et ouverture du canal de vente.",
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
-    site: "https://creasoka.fr/", repo: "https://github.com/Ninewashburn/Creasoka"
+    site: "https://creasoka.fr/"
   },
   {
     name: "Dora Dashboard",
@@ -154,6 +173,22 @@ const PROJECTS_FR = [
     stack: ["Java", "Spring Boot", "Angular", "PostgreSQL"],
     demo: "/projects/bagni-plage/",
     repo: "https://github.com/Ninewashburn/Bagni-Plage"
+  },
+  {
+    name: "Slay the Spreadsheet",
+    tagline: "Projet personnel · Jeu de cartes satirique sur la recherche d'emploi",
+    status: { label: "Acte I jouable", cls: "tech" },
+    game: true,
+    img: "/assets/images/projects/slay-the-spreadsheet.png",
+    context: "La recherche d'emploi racontée par un jeu de cartes : le deck est le profil, les adversaires sont les étapes du recrutement.",
+    problem: "Traduire des phrases réellement reçues en règles de jeu claires, et pouvoir rejouer une partie à l'identique pour corriger un bug.",
+    solution: "Un moteur TypeScript pur et déterministe : à graine égale, partie égale. L'interface ne fait qu'afficher son état.",
+    features: ["Cinq étapes et des offres d'emploi générées", "Aperçu calculé de l'effet de chaque carte", "Progression conservée d'une partie à l'autre", "Pensé d'abord pour le téléphone, en portrait"],
+    architecture: "Moteur TypeScript sans React, interface Next.js 15 et Zustand, export 100 % statique. 64 tests Vitest rejoués en intégration continue.",
+    value: "Une séparation nette entre règles et interface : le même principe qui rend une application métier testable.",
+    stack: ["TypeScript", "Next.js", "Zustand", "Vitest"],
+    demo: "/projects/slay-the-spreadsheet/",
+    repo: "https://github.com/Ninewashburn/Slay-The-Spreadsheet"
   }
 ];
 
@@ -186,9 +221,24 @@ const CVS_EN = [
 
 const PROJECTS_EN = [
   {
+    name: "Orders & Disorder",
+    tagline: "Personal project · Online strategy game, designed for phones first",
+    status: { label: "Live", cls: "prod" },
+    game: true,
+    img: "/assets/images/projects/orders-disorder.png",
+    context: "A complete turn-based tactics game played in the browser, with no install and no account needed for the demo.",
+    problem: "Growing a large set of rules (units, weather, victory modes, AI) without regressions, with the same experience on phone and desktop.",
+    solution: "A rules engine independent from the display, maps and missions described as data, and a Phaser renderer on top.",
+    features: ["30 operations, 24 units and nine ways to win", "AI with three difficulty levels, or two players on one device or remotely", "Map editor with import and export", "Five languages: French, English, German, Spanish, Italian", "Optional account and online saves"],
+    architecture: "JavaScript with no build step: DOM-free engine, Phaser 4 board, accounts and remote games on Supabase, hosted on Vercel. More than 2,000 automated tests plus browser checks.",
+    value: "A product taken from idea to release. AI assistants speed up code, images and voices; I keep the rules, the trade-offs and the sign-off on every version.",
+    stack: ["JavaScript", "Phaser 4", "Supabase", "Vercel"],
+    site: "https://orders-disorder.com/"
+  },
+  {
     name: "Security-Base",
     tagline: "Personal project · Architecture inspired by professional environments",
-    status: { label: "Portfolio / Anonymized", cls: "portfolio" },
+    status: { label: "Business project / Anonymized", cls: "portfolio" },
     img: "/assets/images/projects/security-base.png",
     context: "Incident management in a sensitive business environment, inspired by a professional context.",
     problem: "Incident tracking was fragmented, access rights unclear, and traceability insufficient to meet audit requirements.",
@@ -202,16 +252,16 @@ const PROJECTS_EN = [
   },
   {
     name: "CV Forge",
-    tagline: "Personal project · Local-first prototype",
-    status: { label: "Idea / Prototype", cls: "concept" },
+    tagline: "Personal project · Local-first application, open source (MIT)",
+    status: { label: "Working V1", cls: "done" },
     img: "/assets/images/projects/cv-forge.jpg",
     context: "Multiple job applications to tailor without drift or invented details.",
     problem: "Generating CVs adapted to each job offer while guaranteeing no facts are invented.",
     solution: "A local-first assistant that composes documents from a validated fact repository and keeps a full history.",
-    features: ["Job offer / profile matching", "Generation strictly controlled by facts", "Exact application history"],
-    architecture: "Local-first application, Angular interface, Python processing, SQLite storage.",
+    features: ["Keyword-based offer analysis, without AI", "Evidence bank linked to the profile", "Before / After: every addition is approved before the PDF export", "Application tracking"],
+    architecture: "FastAPI and SQLite API serving an Angular 21 interface, everything stays on the machine. 97 backend tests and 53 frontend tests.",
     value: "Time savings, consistent applications, and full control over the content.",
-    stack: ["Local-first", "Angular", "Python", "SQLite"],
+    stack: ["Angular 21", "FastAPI", "Python", "SQLite"],
     demo: "/projects/cvforge-lite/",
     repo: "https://github.com/Ninewashburn/Cv-Forge"
   },
@@ -227,7 +277,7 @@ const PROJECTS_EN = [
     architecture: "Next.js and TypeScript, Tailwind CSS layout, Vercel deployment.",
     value: "A live production site: online visibility and an open sales channel.",
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
-    site: "https://creasoka.fr/", repo: "https://github.com/Ninewashburn/Creasoka"
+    site: "https://creasoka.fr/"
   },
   {
     name: "Dora Dashboard",
@@ -273,12 +323,28 @@ const PROJECTS_EN = [
     stack: ["Java", "Spring Boot", "Angular", "PostgreSQL"],
     demo: "/projects/bagni-plage/",
     repo: "https://github.com/Ninewashburn/Bagni-Plage"
+  },
+  {
+    name: "Slay the Spreadsheet",
+    tagline: "Personal project · Satirical card game about job hunting (in French)",
+    status: { label: "Act I playable", cls: "tech" },
+    game: true,
+    img: "/assets/images/projects/slay-the-spreadsheet.png",
+    context: "Job hunting told through a card game: the deck is your profile, the opponents are the stages of the hiring process.",
+    problem: "Turning sentences candidates really receive into clear game rules, and replaying a run exactly to fix a bug.",
+    solution: "A pure, deterministic TypeScript engine: same seed, same run. The interface only displays its state.",
+    features: ["Five stages with generated job offers", "Computed preview of every card's effect", "Progress carried over between runs", "Designed for phones first, in portrait"],
+    architecture: "React-free TypeScript engine, Next.js 15 and Zustand interface, fully static export. 64 Vitest tests run in continuous integration.",
+    value: "A clean split between rules and interface: the same principle that makes a business application testable.",
+    stack: ["TypeScript", "Next.js", "Zustand", "Vitest"],
+    demo: "/projects/slay-the-spreadsheet/",
+    repo: "https://github.com/Ninewashburn/Slay-The-Spreadsheet"
   }
 ];
 
 const EXPERTISE_EN = [
-  { title: "Business apps & APIs",  desc: "Business logic, services and robust REST APIs.",                  skills: ["Java", "Spring Boot", "Laravel", "Symfony", "API REST"] },
-  { title: "Frontend & UX",         desc: "Clear management interfaces and smooth user journeys.",            skills: ["Angular", "TypeScript", "Interfaces de gestion"] },
+  { title: "Business apps & APIs",  desc: "Business logic, services and robust REST APIs.",                  skills: ["Java", "Spring Boot", "Laravel", "Symfony", "REST API"] },
+  { title: "Frontend & UX",         desc: "Clear management interfaces and smooth user journeys.",            skills: ["Angular", "TypeScript", "Management interfaces"] },
   { title: "Data & integration",    desc: "Data modelling, querying and integration.",                        skills: ["SQL", "PostgreSQL", "Migrations", "Optimisation"] },
   { title: "Delivery & quality",    desc: "Containerisation, CI/CD, and documented, tested code.",            skills: ["Docker", "Git", "CI/CD", "Documentation", "Tests"] }
 ];
@@ -317,13 +383,15 @@ const TECH_FILTERS = [
   { label: "Laravel",        key: "laravel" },
   { label: "Symfony",        key: "symfony" },
   { label: "Python",         key: "python" },
+  { label: "JS / Next.js",   key: "js" },
   { label: "Docker",         key: "docker" },
 ];
 
 function matchesFilter(stack, key) {
   if (!key) return true;
   const s = stack.map((t) => t.toLowerCase()).join(" ");
-  if (key === "java") return s.includes("java") || s.includes("spring");
+  if (key === "java") return /\b(java|spring)\b/.test(s);   // mot entier : "JavaScript" n'est pas du Java
+  if (key === "js") return s.includes("javascript") || s.includes("next.js");
   return s.includes(key);
 }
 
@@ -374,9 +442,9 @@ function renderProjects() {
   grid.innerHTML = PROJECTS.map((p, i) => {
     const pos = p.thumbPos ?? "center top";
     let links = "";
-    if (p.demo) links += `<a class="repo-link" href="${p.demo}" target="_blank" rel="noopener">${icon("external", 15)} Démo</a>`;
-    if (p.site) links += `<a class="repo-link" href="${p.site}" target="_blank" rel="noopener">${icon("external", 15)} Site</a>`;
-    if (p.repo) links += `<a class="repo-link" href="${p.repo}" target="_blank" rel="noopener">${icon("github", 15)} Dépôt</a>`;
+    if (p.demo) links += `<a class="repo-link" href="${p.demo}" target="_blank" rel="noopener">${icon("external", 15)} ${t(p.game ? UI.playGame : UI.cardDemo)}</a>`;
+    if (p.site) links += `<a class="repo-link" href="${p.site}" target="_blank" rel="noopener">${icon("external", 15)} ${t(p.game ? UI.playGame : UI.cardSite)}</a>`;
+    if (p.repo) links += `<a class="repo-link" href="${p.repo}" target="_blank" rel="noopener">${icon("github", 15)} ${t(UI.cardRepo)}</a>`;
     return `
       <article class="pcard reveal" data-stack='${JSON.stringify(p.stack)}'>
         <div class="pcard-thumb"><img src="${p.img}" alt="" loading="lazy" decoding="async" style="object-position:${pos}"></div>
@@ -467,8 +535,8 @@ function openModal(p, trigger) {
   ];
 
   let foot = "";
-  if (p.demo) foot += `<a class="btn btn-secondary btn-sm" href="${p.demo}" target="_blank" rel="noopener">${icon("external", 16)} ${t(UI.viewDemo)}</a>`;
-  if (p.site) foot += `<a class="btn btn-secondary btn-sm" href="${p.site}" target="_blank" rel="noopener">${icon("external", 16)} ${t(UI.visitSite)}</a>`;
+  if (p.demo) foot += `<a class="btn btn-secondary btn-sm" href="${p.demo}" target="_blank" rel="noopener">${icon("external", 16)} ${t(p.game ? UI.playGame : UI.viewDemo)}</a>`;
+  if (p.site) foot += `<a class="btn btn-secondary btn-sm" href="${p.site}" target="_blank" rel="noopener">${icon("external", 16)} ${t(p.game ? UI.playGame : UI.visitSite)}</a>`;
   if (p.repo) foot += `<a class="btn btn-secondary btn-sm" href="${p.repo}" target="_blank" rel="noopener">${icon("github", 16)} ${t(UI.viewRepo)}</a>`;
   foot += `<button class="btn btn-outline btn-sm" data-close>${t(UI.close)}</button>`;
 
