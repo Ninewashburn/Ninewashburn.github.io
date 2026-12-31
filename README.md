@@ -21,7 +21,7 @@
 │   └── index.html      - page principale (EN)
 ├── projects/           - démos interactives autonomes (un dossier = une démo)
 │   ├── security-base/  - gestion d'incidents, RBAC 4 rôles (inspiré du projet Laravel/Angular)
-│   ├── cvforge-lite/   - assistant CV local-first, matching par mots-clés + visite guidée (prototype)
+│   ├── cvforge-lite/   - CVForge complet (build Angular + Python dans le navigateur), voir ci-dessous
 │   ├── dora-dashboard/ - métriques DORA multi-équipes, flux live, FR/EN (inspiré du projet Angular/FastAPI)
 │   ├── nimes-alerie/   - mini-jeu Space Invaders sur canvas (refonte e-commerce Angular/Symfony)
 │   ├── slay-the-spreadsheet/ - export statique du jeu (Next.js), voir ci-dessous
@@ -42,6 +42,10 @@ Chaque démo suit la même structure (`index.html` + `style.css` + `app.js`), es
 Exception : `projects/slay-the-spreadsheet/` est un build, pas du code à modifier ici. Pour le mettre à jour, lancer
 `npm run build:offline` dans le dépôt du jeu, copier `out/` (sans `audio/`, inutilisé), puis rendre relatifs les chemins
 `/icon.svg` et `/manifest.webmanifest` dans `index.html` et `manifest.webmanifest`.
+
+Exception : `projects/cvforge-lite/` est aussi un build, celui de l'application CVForge complète (l'adresse de l'ancienne
+version Lite est gardée pour les liens déjà partagés). Pour le mettre à jour : `python build_web.py` dans `backend/` du
+dépôt CV-Forge, puis remplacer tout le contenu du dossier par celui de `frontend/dist/cvforge-web/browser/`.
 
 ## Fonctionnalités
 
