@@ -1,1 +1,0 @@
-var e={name:"Renaud Meynadier",job:"d\xE9veloppeur full stack",portfolio:"https://renaudmeynadier.com/",linkedin:"https://www.linkedin.com/in/renaud-m-063",source:"https://github.com/Ninewashburn/CV-Forge",game:"https://orders-disorder.com/"};export{e as a};
