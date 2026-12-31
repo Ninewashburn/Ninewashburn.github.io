@@ -2040,3 +2040,44 @@ section {
     letter-spacing: -0.02em;
     font-weight: 700;
 }
+
+/* ==========================================================================
+   Titres sur une seule ligne, en français comme en anglais.
+   La taille suit la largeur de l'écran sur téléphone ; les textes restent
+   courts dans script.js (sous-titre de carte : 40 caractères au plus).
+   ========================================================================== */
+.mstep h3 {
+    font-size: clamp(0.92rem, 1.3vw, 1.08rem);
+}
+
+@media (max-width: 860px) {
+    .mstep h3 {
+        font-size: 1.08rem;
+    }
+}
+
+@media (max-width: 560px) {
+    .hero h1 {
+        font-size: 7.1vw;
+        white-space: nowrap;
+    }
+
+    .about-title {
+        font-size: 5.8vw;
+    }
+
+    /* Trois boutons sur une ligne : l'icône s'y écrasait, le texte suffit */
+    .hero-actions .btn-secondary {
+        padding-inline: 8px;
+    }
+
+    .hero-actions .btn-secondary svg {
+        display: none;
+    }
+
+    .hero .eyebrow,
+    .pcard-tagline {
+        font-size: min(0.7rem, 2.75vw);
+        letter-spacing: 0;
+    }
+}

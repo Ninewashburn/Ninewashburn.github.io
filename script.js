@@ -72,7 +72,7 @@ const CVS_FR = [
 const PROJECTS_FR = [
   {
     name: "Orders & Disorder",
-    tagline: "Projet personnel · Jeu de stratégie en ligne, conçu d'abord pour le téléphone",
+    tagline: "Projet personnel · Jeu de stratégie",
     status: { label: "En ligne", cls: "prod" },
     game: true,
     img: "/assets/images/projects/orders-disorder.png",
@@ -87,7 +87,7 @@ const PROJECTS_FR = [
   },
   {
     name: "Security-Base",
-    tagline: "Projet personnel · Architecture inspirée d'environnements professionnels",
+    tagline: "Projet personnel · Gestion d'incidents",
     status: { label: "Projet métier / Anonymisé", cls: "portfolio" },
     img: "/assets/images/projects/security-base.png",
     context: "Pilotage des incidents dans un environnement métier sensible, inspiré d'un contexte professionnel.",
@@ -102,7 +102,7 @@ const PROJECTS_FR = [
   },
   {
     name: "CV Forge",
-    tagline: "Projet personnel · Application locale, open source (MIT)",
+    tagline: "Projet personnel · Local, open source",
     status: { label: "V1 fonctionnelle", cls: "done" },
     img: "/assets/images/projects/cv-forge.jpg",
     context: "Candidatures multiples à personnaliser sans dérive ni invention.",
@@ -131,7 +131,7 @@ const PROJECTS_FR = [
   },
   {
     name: "Dora Dashboard",
-    tagline: "Projet personnel · Inspiré de pratiques DevOps réelles",
+    tagline: "Projet personnel · Pilotage DevOps",
     status: { label: "Projet technique", cls: "tech" },
     img: "/assets/images/projects/dora-dashboard.png",
     context: "Pilotage de la performance de livraison logicielle via les métriques DORA.",
@@ -146,7 +146,7 @@ const PROJECTS_FR = [
   },
   {
     name: "La Nîmes'Alerie",
-    tagline: "Projet personnel · Refonte e-commerce de bout en bout",
+    tagline: "Projet personnel · Refonte e-commerce",
     status: { label: "Terminé", cls: "done" },
     img: "/assets/images/projects/nimes-alerie.png",
     context: "Ancienne boutique e-commerce monolithique devenue difficile à faire évoluer.",
@@ -161,7 +161,7 @@ const PROJECTS_FR = [
   },
   {
     name: "Bagni-Plage",
-    tagline: "Projet personnel · Application de réservation",
+    tagline: "Projet personnel · Réservation en ligne",
     status: { label: "Terminé", cls: "done" },
     img: "/assets/images/projects/bagni-plage.png",
     context: "Gestion des réservations d'emplacements de plage et de leurs options.",
@@ -176,7 +176,7 @@ const PROJECTS_FR = [
   },
   {
     name: "Slay the Spreadsheet",
-    tagline: "Projet personnel · Jeu de cartes satirique sur la recherche d'emploi",
+    tagline: "Projet personnel · Jeu de cartes",
     status: { label: "Acte I jouable", cls: "tech" },
     game: true,
     img: "/assets/images/projects/slay-the-spreadsheet.png",
@@ -200,6 +200,7 @@ const EXPERTISE_FR = [
 ];
 
 const EXPERIENCE_FR = [
+  { co: "Vitrobio",        role: "Développeur Full Stack",  meta: "Dispositifs médicaux",  points: ["Python / JavaScript", "Refonte d'une GED", "Modules Odoo"] },
   { co: "URSSAF Auvergne", role: "Développeur Full Stack",  meta: "Applications métier",   points: ["Laravel / Angular", "API REST", "Modernisation d'application"] },
   { co: "Syxperiane",      role: "Consultant Développeur",  meta: "Conseil & intégration", points: ["Java / SQL", "Intégration ERP", "Analyse fonctionnelle"] },
   { co: "Almerys",         role: "Développeur Angular",     meta: "Santé / assurance",     points: ["Tests Jasmine", "CI/CD", "Refonte UI"] },
@@ -207,10 +208,10 @@ const EXPERIENCE_FR = [
 ];
 
 const METHOD_FR = [
-  { idx: "01", title: "Comprendre l'existant",            text: "Lire les flux, repérer les irritants et distinguer le besoin métier de l'habitude technique." },
-  { idx: "02", title: "Analyser les besoins métier",      text: "Cadrer les priorités avec les parties prenantes et tracer les décisions structurantes." },
-  { idx: "03", title: "Construire des solutions maintenables", text: "Développer par incréments, tester les parcours clés et documenter ce qui doit durer." },
-  { idx: "04", title: "Livrer et améliorer en continu",   text: "Préparer la mise en ligne, écouter les retours et rendre l'application plus simple à maintenir." }
+  { idx: "01", title: "Comprendre d'abord",            text: "Lire les flux, repérer les irritants et distinguer le besoin métier de l'habitude technique." },
+  { idx: "02", title: "Cadrer les besoins",      text: "Cadrer les priorités avec les parties prenantes et tracer les décisions structurantes." },
+  { idx: "03", title: "Construire durable", text: "Développer par incréments, tester les parcours clés et documenter ce qui doit durer." },
+  { idx: "04", title: "Livrer, améliorer",   text: "Préparer la mise en ligne, écouter les retours et rendre l'application plus simple à maintenir." }
 ];
 
 /* ---- Données EN ----------------------------------------------------------- */
@@ -222,7 +223,7 @@ const CVS_EN = [
 const PROJECTS_EN = [
   {
     name: "Orders & Disorder",
-    tagline: "Personal project · Online strategy game, designed for phones first",
+    tagline: "Personal project · Strategy game",
     status: { label: "Live", cls: "prod" },
     game: true,
     img: "/assets/images/projects/orders-disorder.png",
@@ -237,7 +238,7 @@ const PROJECTS_EN = [
   },
   {
     name: "Security-Base",
-    tagline: "Personal project · Architecture inspired by professional environments",
+    tagline: "Personal project · Incident management",
     status: { label: "Business project / Anonymized", cls: "portfolio" },
     img: "/assets/images/projects/security-base.png",
     context: "Incident management in a sensitive business environment, inspired by a professional context.",
@@ -252,7 +253,7 @@ const PROJECTS_EN = [
   },
   {
     name: "CV Forge",
-    tagline: "Personal project · Local-first application, open source (MIT)",
+    tagline: "Personal project · Local, open source",
     status: { label: "Working V1", cls: "done" },
     img: "/assets/images/projects/cv-forge.jpg",
     context: "Multiple job applications to tailor without drift or invented details.",
@@ -281,7 +282,7 @@ const PROJECTS_EN = [
   },
   {
     name: "Dora Dashboard",
-    tagline: "Personal project · Inspired by real DevOps practices",
+    tagline: "Personal project · DevOps metrics",
     status: { label: "Technical project", cls: "tech" },
     img: "/assets/images/projects/dora-dashboard.png",
     context: "Monitoring software delivery performance via DORA metrics.",
@@ -296,7 +297,7 @@ const PROJECTS_EN = [
   },
   {
     name: "La Nîmes'Alerie",
-    tagline: "Personal project · End-to-end e-commerce redesign",
+    tagline: "Personal project · E-commerce redesign",
     status: { label: "Completed", cls: "done" },
     img: "/assets/images/projects/nimes-alerie.png",
     context: "A legacy e-commerce monolith that had become difficult to evolve.",
@@ -311,7 +312,7 @@ const PROJECTS_EN = [
   },
   {
     name: "Bagni-Plage",
-    tagline: "Personal project · Booking application",
+    tagline: "Personal project · Online booking",
     status: { label: "Completed", cls: "done" },
     img: "/assets/images/projects/bagni-plage.png",
     context: "Managing beach spot reservations and their add-on options.",
@@ -326,7 +327,7 @@ const PROJECTS_EN = [
   },
   {
     name: "Slay the Spreadsheet",
-    tagline: "Personal project · Satirical card game about job hunting (in French)",
+    tagline: "Personal project · Card game (French)",
     status: { label: "Act I playable", cls: "tech" },
     game: true,
     img: "/assets/images/projects/slay-the-spreadsheet.png",
@@ -350,6 +351,7 @@ const EXPERTISE_EN = [
 ];
 
 const EXPERIENCE_EN = [
+  { co: "Vitrobio",        role: "Full Stack Developer",    meta: "Medical devices",         points: ["Python / JavaScript", "Document management system", "Odoo modules"] },
   { co: "URSSAF Auvergne", role: "Full Stack Developer",    meta: "Business applications",   points: ["Laravel / Angular", "REST API", "Application modernisation"] },
   { co: "Syxperiane",      role: "Developer Consultant",    meta: "Consulting & integration", points: ["Java / SQL", "ERP integration", "Functional analysis"] },
   { co: "Almerys",         role: "Angular Developer",       meta: "Health / insurance",       points: ["Jasmine tests", "CI/CD", "UI redesign"] },
@@ -357,10 +359,10 @@ const EXPERIENCE_EN = [
 ];
 
 const METHOD_EN = [
-  { idx: "01", title: "Understand the existing system",    text: "Read the flows, identify pain points, and distinguish business needs from technical habits." },
-  { idx: "02", title: "Analyse business requirements",     text: "Frame priorities with stakeholders and document key architectural decisions." },
-  { idx: "03", title: "Build maintainable solutions",      text: "Develop incrementally, test key flows, and document what needs to last." },
-  { idx: "04", title: "Deliver and improve continuously",  text: "Prepare the release, listen to feedback, and make the application easier to maintain." }
+  { idx: "01", title: "Understand first",    text: "Read the flows, identify pain points, and distinguish business needs from technical habits." },
+  { idx: "02", title: "Frame the needs",     text: "Frame priorities with stakeholders and document key architectural decisions." },
+  { idx: "03", title: "Build to last",      text: "Develop incrementally, test key flows, and document what needs to last." },
+  { idx: "04", title: "Ship and improve",  text: "Prepare the release, listen to feedback, and make the application easier to maintain." }
 ];
 
 /* ---- Sélecteurs de locale ------------------------------------------------- */
