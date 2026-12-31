@@ -79,7 +79,7 @@ const PROJECTS_FR = [
     context: "Un jeu de tactique au tour par tour complet, jouable dans le navigateur, sans installation ni compte pour la démo.",
     problem: "Faire évoluer des règles nombreuses (unités, météo, modes de victoire, IA) sans régression, avec la même expérience sur téléphone et sur ordinateur.",
     solution: "Un moteur de règles indépendant de l'affichage, des cartes et missions décrites en données, et un rendu Phaser par-dessus.",
-    features: ["30 opérations, 24 unités et neuf façons de gagner", "IA en trois difficultés, ou partie à deux sur le même appareil ou à distance", "Atelier de cartes avec import et export", "Cinq langues : français, anglais, allemand, espagnol, italien", "Compte facultatif et sauvegarde en ligne"],
+    features: ["24 unités et neuf façons de gagner", "IA en trois difficultés, ou partie à deux sur le même appareil ou à distance", "Atelier de cartes avec import et export", "Cinq langues : français, anglais, allemand, espagnol, italien", "Compte facultatif et sauvegarde en ligne"],
     architecture: "JavaScript sans étape de build : moteur sans DOM, plateau Phaser 4, comptes et parties à distance sur Supabase, hébergement Vercel. Plus de 2 000 tests automatisés et des recettes navigateur.",
     value: "Un produit mené de l'idée à la mise en ligne. Des assistants IA accélèrent le code, les images et les voix ; je garde les règles, les arbitrages et la validation de chaque version.",
     stack: ["JavaScript", "Phaser 4", "Supabase", "Vercel"],
@@ -200,7 +200,7 @@ const EXPERTISE_FR = [
 ];
 
 const EXPERIENCE_FR = [
-  { co: "Vitrobio",        role: "Développeur Full Stack",  meta: "Dispositifs médicaux",  points: ["Python / JavaScript", "Refonte d'une GED", "Modules Odoo"] },
+  { co: "Vitrobio",        role: "Développeur Backend Python / Odoo",  meta: "Dispositifs médicaux",  points: ["Python / JavaScript", "Refonte d'une GED", "Modules Odoo"] },
   { co: "URSSAF Auvergne", role: "Développeur Full Stack",  meta: "Applications métier",   points: ["Laravel / Angular", "API REST", "Modernisation d'application"] },
   { co: "Syxperiane",      role: "Consultant Développeur",  meta: "Conseil & intégration", points: ["Java / SQL", "Intégration ERP", "Analyse fonctionnelle"] },
   { co: "Almerys",         role: "Développeur Angular",     meta: "Santé / assurance",     points: ["Tests Jasmine", "CI/CD", "Refonte UI"] },
@@ -230,7 +230,7 @@ const PROJECTS_EN = [
     context: "A complete turn-based tactics game played in the browser, with no install and no account needed for the demo.",
     problem: "Growing a large set of rules (units, weather, victory modes, AI) without regressions, with the same experience on phone and desktop.",
     solution: "A rules engine independent from the display, maps and missions described as data, and a Phaser renderer on top.",
-    features: ["30 operations, 24 units and nine ways to win", "AI with three difficulty levels, or two players on one device or remotely", "Map editor with import and export", "Five languages: French, English, German, Spanish, Italian", "Optional account and online saves"],
+    features: ["24 units and nine ways to win", "AI with three difficulty levels, or two players on one device or remotely", "Map editor with import and export", "Five languages: French, English, German, Spanish, Italian", "Optional account and online saves"],
     architecture: "JavaScript with no build step: DOM-free engine, Phaser 4 board, accounts and remote games on Supabase, hosted on Vercel. More than 2,000 automated tests plus browser checks.",
     value: "A product taken from idea to release. AI assistants speed up code, images and voices; I keep the rules, the trade-offs and the sign-off on every version.",
     stack: ["JavaScript", "Phaser 4", "Supabase", "Vercel"],
@@ -351,7 +351,7 @@ const EXPERTISE_EN = [
 ];
 
 const EXPERIENCE_EN = [
-  { co: "Vitrobio",        role: "Full Stack Developer",    meta: "Medical devices",         points: ["Python / JavaScript", "Document management system", "Odoo modules"] },
+  { co: "Vitrobio",        role: "Backend Python / Odoo Developer",    meta: "Medical devices",         points: ["Python / JavaScript", "Document management system", "Odoo modules"] },
   { co: "URSSAF Auvergne", role: "Full Stack Developer",    meta: "Business applications",   points: ["Laravel / Angular", "REST API", "Application modernisation"] },
   { co: "Syxperiane",      role: "Developer Consultant",    meta: "Consulting & integration", points: ["Java / SQL", "ERP integration", "Functional analysis"] },
   { co: "Almerys",         role: "Angular Developer",       meta: "Health / insurance",       points: ["Jasmine tests", "CI/CD", "UI redesign"] },
